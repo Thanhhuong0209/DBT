@@ -1,0 +1,12 @@
+quanlydonhang:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: dbtquanlydulieu
+      dataset: raw
+      threads: 1
+      keyfile: "{{ env_var('DBT_KEYFILE_PATH', 'dbtquanlydulieu-5aed11e3b51c.json') }}"
+      timeout_seconds: 300
+      location: US 

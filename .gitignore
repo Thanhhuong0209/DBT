@@ -1,0 +1,32 @@
+# DBT
+target/
+dbt_packages/
+logs/
+.dbt/
+
+# Environment variables
+.env
+.env.local
+
+# Service account keys (bảo mật)
+dbtquanlydulieu-*.json
+*.json
+!service-account-key-template.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
